@@ -1,0 +1,9 @@
+# Comment je me connecte ?
+Sur la page d'accueil, en haut à droite, il y a une roue crantée. Tapez avec un doigt dessus.
+![Paramètres de gestion de troupeau](https://www.neme-sys.fr/assets/settings.jpg)
+Si l'option avec abonnement est sélectionnée, vous pouvez saisir votre adresse mail et votre mot de passe pour vous authentifier.
+![Gestion de troupeau connectée](https://www.neme-sys.fr/assets/connecte.jpg)
+Si l'authentification réussie, vous enregistrez la configuration et l'application reviendra sur la page d'accueil. Le numéro de cheptel que vous avez saisi à l'inscription s'affichera en haut, l'adresse mail en bas.
+Si l'option avec abonnement est désélectionnée, vous avez alors la possibilité de sauvegarder la base de données stockée en local sur votre smartphone et de restaurer une ancienne sauvegarde.
+![Gestion de troupeau en local](https://www.neme-sys.fr/assets/autnome.jpg)
+
