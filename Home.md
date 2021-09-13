@@ -1,6 +1,5 @@
 # Comment je me connecte ?
-Sur la page d'accueil, en haut à droite, il y a une roue crantée. Tapez avec un doigt dessus.
-<img src="https://www.neme-sys.fr/assets/settings.jpg" width="200" height="400" alt="[Paramètres de gestion de troupeau">
+Sur la page d'accueil, en haut à droite, il y a une roue crantée. Tapez avec un doigt dessus.  <img src="https://www.neme-sys.fr/assets/settings.jpg" width="200" height="400" alt="[Paramètres de gestion de troupeau">
 ![Paramètres de gestion de troupeau](https://www.neme-sys.fr/assets/settings.jpg)
 Si l'option avec abonnement est sélectionnée, vous pouvez saisir votre adresse mail et votre mot de passe pour vous authentifier.
 ![Gestion de troupeau connectée](https://www.neme-sys.fr/assets/connecte.jpg)
